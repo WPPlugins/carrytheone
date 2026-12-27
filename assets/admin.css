@@ -1,0 +1,45 @@
+/* CarryTheOne Accounting Connector: the plug-in's page. Colours follow the WordPress admin's own. */
+
+.carrytheone .carrytheone-lede {
+	max-width: 60em;
+	font-size: 14px;
+}
+
+.carrytheone .carrytheone-checks th {
+	width: 14em;
+	font-weight: 600;
+}
+
+.carrytheone .carrytheone-check-status {
+	width: 11em;
+	white-space: nowrap;
+}
+
+.carrytheone .carrytheone-ok .dashicons {
+	color: #00a32a;
+}
+
+.carrytheone .carrytheone-fail .dashicons {
+	color: #d63638;
+}
+
+.carrytheone .carrytheone-advice .dashicons {
+	color: #dba617;
+}
+
+.carrytheone .carrytheone-permissions label {
+	display: inline-block;
+	margin: 4px 0;
+}
+
+.carrytheone .carrytheone-copy-source {
+	max-width: 44em;
+}
+
+.carrytheone .carrytheone-new-key h2 {
+	margin-top: 0.8em;
+}
+
+.carrytheone .carrytheone-keys {
+	max-width: 50em;
+}
